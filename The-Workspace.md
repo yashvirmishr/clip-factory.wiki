@@ -2,7 +2,7 @@
 
 Clip Factory uses the shape of a professional editing application: a project bin on the left, a working stage in the centre, a context-sensitive inspector on the right, and a status rail along the bottom. The difference is that every panel is ranked around review, not around an empty timeline.
 
-![Triage workspace with Project, Reel and Inspector](https://raw.githubusercontent.com/yashvirmishr/clip-factory/main/docs/wiki/images/workspace-reel.png)
+![Triage workspace with Project, Reel and Inspector](https://raw.githubusercontent.com/wiki/yashvirmishr/clip-factory/images/workspace-reel.png)
 
 ## The shell
 

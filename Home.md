@@ -4,7 +4,7 @@ Clip Factory is a local-first cutting room for turning long videos into vertical
 
 It ingests a VOD, finds sentence-bounded moments, rejects the obvious failures, asks a model to judge a shortlist, and puts the result in an editor. You review the evidence, adjust the hook and trim, then render a 1080 × 1920 master or hand the whole reel to another editor as a timeline.
 
-![The Reel workspace in Triage](https://raw.githubusercontent.com/yashvirmishr/clip-factory/main/docs/wiki/images/workspace-reel.png)
+![The Reel workspace in Triage](https://raw.githubusercontent.com/wiki/yashvirmishr/clip-factory/images/workspace-reel.png)
 
 ## The two ideas behind it
 

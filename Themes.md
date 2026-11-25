@@ -2,7 +2,7 @@
 
 Clip Factory is themed from nine colours. Everything else — hairlines, muted text, button states, the monitor surround, the timeline canvas — is derived from those seeds. The result is a room you can change without editing CSS.
 
-![The theme marketplace with live miniature previews](https://raw.githubusercontent.com/yashvirmishr/clip-factory/main/docs/wiki/images/theme-atelier.png)
+![The theme marketplace with live miniature previews](https://raw.githubusercontent.com/wiki/yashvirmishr/clip-factory/images/theme-atelier.png)
 
 Open the atelier from the round swatch at the right of the status bar, or from **View → Theme atelier**.
 
